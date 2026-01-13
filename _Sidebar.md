@@ -1,6 +1,6 @@
 **Pages**
 - Home
-- Общая информация
+- [Общая информация](https://github.com/Bloklil/example-for-graduate-work/wiki/Общая-информация)
 - 🚀 Быстрый старт
 - 🏗️ Архитектура
 - 🔧 API документация
