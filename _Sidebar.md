@@ -3,7 +3,7 @@
 - [Общая информация](https://github.com/Bloklil/example-for-graduate-work/wiki/Общая-информация)
 - 🚀 Быстрый старт
 - 🏗️ Архитектура
-- 🔧 API документация
+- 🔧 [API документация](https://github.com/Bloklil/example-for-graduate-work/wiki/API-документация)
 - 🗄️ [База данных](https://github.com/Bloklil/example-for-graduate-work/wiki/База-данных)
 - 🧪 Тестирование
 - 🐳 Docker & Развертывание
