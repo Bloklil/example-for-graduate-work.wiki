@@ -1,6 +1,6 @@
 **Pages**
-- Home
-- [Общая информация](https://github.com/Bloklil/example-for-graduate-work/wiki/Общая-информация)
+- 🏠 [Home](https://github.com/Bloklil/example-for-graduate-work/wiki)
+- ℹ️ [Общая информация](https://github.com/Bloklil/example-for-graduate-work/wiki/Общая-информация)
 - 🚀 [Быстрый старт](https://github.com/Bloklil/example-for-graduate-work/wiki/Быстрый-старт)
 - 🏗️ [Архитектура](https://github.com/Bloklil/example-for-graduate-work/wiki/Архитектура)
 - 🔧 [API документация](https://github.com/Bloklil/example-for-graduate-work/wiki/API-документация)
